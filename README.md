@@ -7,8 +7,10 @@ This page holds the official installers for **Page**, the private PDF reader and
 | File | For |
 |---|---|
 | `locel-page_setup.exe` | Windows 11, 64-bit |
-| `locel-page_apple-silicon.dmg` | Macs with an M chip, macOS 14 or newer |
+| `locel-page_apple-silicon.dmg` | Macs with an M chip, macOS 14 or newer. **In beta testing** |
 | `locel-page_intel.dmg` | Macs with an Intel processor, macOS 14 or newer |
+
+The Apple silicon version is a beta: it has had less testing than the others. Please tell us what you find at support@locel.in.
 
 Not sure which Mac you have? Open the Apple menu and choose About This Mac.
 
